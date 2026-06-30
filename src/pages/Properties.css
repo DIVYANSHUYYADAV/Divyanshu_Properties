@@ -1,0 +1,10 @@
+.filters-bar { background:var(--white);border-bottom:1px solid rgba(201,168,76,0.15);padding:28px 0;position:sticky;top:80px;z-index:100;box-shadow:var(--shadow-sm); }
+.filters-section { display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px; }
+.filters-section:last-of-type { margin-bottom:0; }
+.filters-label { font-size:0.8rem;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1px;white-space:nowrap;min-width:80px; }
+.filters-pills { display:flex;flex-wrap:wrap;gap:8px; }
+.filter-pill { padding:6px 16px;border-radius:50px;border:1.5px solid rgba(201,168,76,0.3);background:transparent;color:var(--text-secondary);font-size:0.82rem;font-weight:500;cursor:pointer;transition:var(--transition);font-family:var(--font-primary); }
+.filter-pill:hover { border-color:var(--gold);color:var(--gold-dark); }
+.filter-pill.active { background:var(--navy);border-color:var(--navy);color:var(--white); }
+.filters-count { font-size:0.85rem;color:var(--text-light);font-weight:500;padding:8px 0;border-top:1px solid var(--light-grey);margin-top:8px; }
+.no-results { text-align:center;padding:80px 20px; }
